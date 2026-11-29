@@ -1,0 +1,13 @@
+<vbox id="zotero-prefpane-assetfeed">
+	<groupbox>
+		<label><html:h2>AssetFeed AI Detector</html:h2></label>
+		<label>API key</label>
+		<html:input type="password" preference="pref-assetfeed-apikey" style="width: 28em"/>
+		<description>Create a key at https://assetfeed.com/api-keys. The key is stored unencrypted in your Zotero profile and sent as a bearer token with each check.</description>
+		<description>The detector reads English text only and needs at least 50 words. The result is a probabilistic estimate, not proof.</description>
+		<description>Checks made with an API key are not stored and are not used for training, see the inference data policy at https://assetfeed.com/inference-data-policy.</description>
+	</groupbox>
+	<preferences>
+		<preference id="pref-assetfeed-apikey" name="extensions.zotero.assetfeed.apiKey" type="string"/>
+	</preferences>
+</vbox>

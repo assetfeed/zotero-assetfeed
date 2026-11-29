@@ -1,0 +1,11 @@
+{
+	"name": "zotero-assetfeed",
+	"version": "1.0.0",
+	"private": true,
+	"description": "Zotero 7 add-on that checks abstracts and notes with the AssetFeed AI Detector.",
+	"license": "MIT",
+	"scripts": {
+		"test": "node --test",
+		"build": "node build.js"
+	}
+}
