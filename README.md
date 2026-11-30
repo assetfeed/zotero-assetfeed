@@ -18,7 +18,7 @@ The detector reads English text only and needs at least 50 words. The result is 
 - The text you check is sent to `https://api.assetfeed.com/api/v1/ai-detector/checks`. Nothing is sent until you choose a menu item.
 - An AssetFeed API key is required. It is stored unencrypted in your Zotero profile and sent as a bearer token with each check.
 - Checks made with an API key are not stored and are not used for training, see the [inference data policy](https://assetfeed.com/inference-data-policy).
-- Each check uses AssetFeed credits. A text that can't be scored, such as one that is too short or not in English, is not charged. Free accounts get 100 credits a month. Pricing: [assetfeed.com/pricing](https://assetfeed.com/pricing).
+- Each check uses AssetFeed credits. A text that can't be scored, such as one that is too short or not in English, is not charged. The free plan includes 100 credits a month. Pricing: [assetfeed.com/pricing](https://assetfeed.com/pricing).
 - To try the detector without a key, use the free check in the browser: [assetfeed.com/ai-content-detector](https://assetfeed.com/ai-content-detector).
 - API details: [assetfeed.com/ai-content-detector/api](https://assetfeed.com/ai-content-detector/api). Privacy policy: [assetfeed.com/privacy-policy](https://assetfeed.com/privacy-policy).
 

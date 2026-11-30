@@ -5,7 +5,7 @@
 				{
 					"version": "1.0.0",
 					"update_link": "https://github.com/assetfeed/zotero-assetfeed/releases/download/v1.0.0/zotero-assetfeed-1.0.0.xpi",
-					"update_hash": "sha256:1c78f6eb1ac8e63f5ffe84944e6b37c9170c8cee567d0a2c5ab0d3e3db3c4222",
+					"update_hash": "sha256:340c4cdc502c14c8652ea99b34cba4c8943c1473175205d34cec2035a4f99ccb",
 					"applications": {
 						"zotero": {
 							"strict_min_version": "7.0"

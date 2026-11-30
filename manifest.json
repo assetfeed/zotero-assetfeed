@@ -2,7 +2,7 @@
 	"manifest_version": 2,
 	"name": "AssetFeed AI Detector",
 	"version": "1.0.0",
-	"description": "Checks the abstract of an item or a note for AI-written text with the AssetFeed AI Detector.",
+	"description": "Checks the abstract of an item or the text of a note for AI-written text with the AssetFeed AI Detector.",
 	"author": "AssetFeed",
 	"homepage_url": "https://github.com/assetfeed/zotero-assetfeed",
 	"applications": {

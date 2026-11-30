@@ -5,11 +5,11 @@ var AssetFeedCore = (function () {
 	const ENDPOINT = "https://api.assetfeed.com/api/v1/ai-detector/checks";
 
 	const M = {
-		NO_KEY: "Add your AssetFeed API key in Zotero Settings, AssetFeed AI Detector, or set ASSETFEED_API_KEY.",
+		NO_KEY: "Add your AssetFeed API key in Zotero Settings > AssetFeed AI Detector, or set the ASSETFEED_API_KEY environment variable.",
 		NOTHING: "There is no text to check.",
 		CHECKING: "Checking for AI writing...",
-		UNREACHABLE: "Could not reach the AI detector.",
-		FAILED: "The AI check failed.",
+		UNREACHABLE: "Could not reach the AI detector. Check your connection and try again.",
+		FAILED: "The AI check failed. Try again later.",
 		TOO_SHORT: "The text is too short. The detector needs at least 50 words.",
 		UNSUPPORTED_LANGUAGE: "The detector supports English text only.",
 		CANNOT_SCORE: "The detector could not score this text.",
@@ -23,7 +23,7 @@ var AssetFeedCore = (function () {
 	};
 	const HTTP_ERRORS = {
 		401: "The AI check needs a valid AssetFeed API key.",
-		402: "Not enough credits for this check.",
+		402: "Not enough credits for this check. See assetfeed.com/pricing.",
 		429: "Too many checks at once. Try again in a minute.",
 		503: "The detector is busy. Try again in a minute.",
 	};
